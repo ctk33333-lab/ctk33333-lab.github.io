@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "tw.beilan.studio",
+      "sha256_cert_fingerprints": [
+        "A8:B7:D1:95:BA:64:C4:C8:78:74:D2:16:27:CC:91:C1:8B:A7:F6:EE:CA:73:D9:65:24:BE:2B:86:F0:89:B6:96"
+      ]
+    }
+  }
+]
